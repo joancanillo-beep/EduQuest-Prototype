@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-bubblegum: "Bubblegum Sans", cursive;
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-nunito: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-primary: #E3BE19;
+  --color-brand-secondary: #FFFDE7;
+  --color-brand-accent-1: #FDE047;
+  --color-brand-accent-2: #FEF08A;
+  --color-faculty-slate: #713F12;
+  --color-faculty-indigo: #EAB308;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-gray-900 font-nunito;
+  }
+}
+
+@layer utilities {
+  .bg-grid-slate {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32' fill='none' stroke='rgb(227 190 25 / 0.05)'%3E%3Cpath d='M0 .5H31.5V32'/%3E%3C/svg%3E");
+  }
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-md border border-white shadow-xl shadow-brand-primary/10;
+  }
+}
+
+.module-card-locked {
+  @apply grayscale opacity-50 cursor-not-allowed pointer-events-none;
+}
+
+.custom-shadow {
+  box-shadow: 0 8px 30px rgba(227, 190, 25, 0.15);
+}
